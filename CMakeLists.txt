@@ -155,8 +155,8 @@ set(LIBRARIES
         mnemonics
         easylogging
         checkpoints
-        cncrypto        
-        miniupnpc
+        cncrypto
+        # miniupnpc — removed: Aime daemon built without UPnP support
         version
         epee
         hardforks

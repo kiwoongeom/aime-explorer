@@ -6634,7 +6634,8 @@ get_tx_details(const transaction& tx,
     }
     else
     {
-        txd.hash = get_pruned_transaction_hash(tx, tx.prunable_hash);
+        // Monero v0.18 API changed: now takes out-parameter, returns bool
+        get_pruned_transaction_hash(tx, tx.prunable_hash, txd.hash);
     }
 
     // get tx public key from extra
