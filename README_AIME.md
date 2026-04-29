@@ -3,6 +3,9 @@
 > Forked from [moneroexamples/onion-monero-blockchain-explorer](https://github.com/moneroexamples/onion-monero-blockchain-explorer)
 > Patched to build against Aime daemon (Monero v0.18.4.6 base).
 
+**Maintained by:** Kiwoong Eom (eric.eom@gmail.com) — GitHub [@kiwoongeom](https://github.com/kiwoongeom)
+**Companion project:** [aime-core](https://github.com/kiwoongeom/aime-core) (the daemon)
+
 A web-based block explorer for the Aime blockchain.
 
 ---
