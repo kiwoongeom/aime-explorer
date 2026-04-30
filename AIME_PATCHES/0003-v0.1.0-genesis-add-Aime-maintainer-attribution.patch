@@ -1,0 +1,26 @@
+From bc6a029bb5994f3a28bf4335b67cd6214f4a19ca Mon Sep 17 00:00:00 2001
+From: Kiwoong Eom <eric.eom@gmail.com>
+Date: Wed, 29 Apr 2026 19:55:22 -0400
+Subject: [PATCH 3/3] v0.1.0-genesis: add Aime maintainer attribution
+
+---
+ README_AIME.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/README_AIME.md b/README_AIME.md
+index bf221fa..9335863 100644
+--- a/README_AIME.md
++++ b/README_AIME.md
+@@ -3,6 +3,9 @@
+ > Forked from [moneroexamples/onion-monero-blockchain-explorer](https://github.com/moneroexamples/onion-monero-blockchain-explorer)
+ > Patched to build against Aime daemon (Monero v0.18.4.6 base).
+ 
++**Maintained by:** Kiwoong Eom (eric.eom@gmail.com) — GitHub [@kiwoongeom](https://github.com/kiwoongeom)
++**Companion project:** [aime-core](https://github.com/kiwoongeom/aime-core) (the daemon)
++
+ A web-based block explorer for the Aime blockchain.
+ 
+ ---
+-- 
+2.43.0
+
